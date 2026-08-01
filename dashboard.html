@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Vanad</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .db-layout{display:grid;grid-template-columns:220px 1fr;min-height:calc(100vh - 64px);}
+  @media (max-width:800px){.db-layout{grid-template-columns:1fr;}}
+  .db-side{border-right:1px solid var(--border);padding:24px 16px;}
+  .db-side a{display:block;padding:9px 12px;border-radius:6px;font-size:14px;color:var(--text-secondary);margin-bottom:2px;}
+  .db-side a.active{background:var(--bg-tertiary);color:var(--text-primary);}
+  .db-main{padding:32px;}
+  .db-row{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-bottom:24px;}
+  @media (max-width:900px){.db-row{grid-template-columns:1fr;}}
+  .feed-item{border-top:1px solid var(--border);padding:14px 0;font-size:14px;}
+  .feed-item:first-child{border-top:none;}
+  .feed-time{color:var(--text-tertiary);font-size:12px;font-family:'JetBrains Mono',monospace;}
+</style>
+</head>
+<body>
+
+<nav class="nav scrolled">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="nav-logo">Vanad<span>.</span></a>
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="index.html#graph">Graph</a>
+      <a href="index.html#sources">Sources</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="security.html">Security</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="nav-cta">
+      <a href="dashboard.html" class="btn btn-ghost">Sign In</a>
+      <a href="pricing.html" class="btn btn-primary">Start Free</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap" style="padding-top:16px">
+  <div class="note-card" style="max-width:none">
+    Preview of the authenticated dashboard, shown with sample data. Creating a real account connects it to your own sources.
+  </div>
+</div>
+
+<div class="db-layout wrap" style="padding-left:0;padding-right:0">
+  <aside class="db-side">
+    <a href="#" class="active">Workspaces</a>
+    <a href="#">Sources</a>
+    <a href="#">Insight feed</a>
+    <a href="#">Graph explorer</a>
+    <a href="#">Search</a>
+    <a href="#">Export</a>
+  </aside>
+
+  <main class="db-main">
+    <h2 style="font-size:22px;margin-bottom:20px">Workspaces</h2>
+    <div class="db-row">
+      <div class="capability-card">
+        <h3>Q3 Strategy Research</h3>
+        <p>12 documents · 3 sources connected · last synced 2 min ago</p>
+      </div>
+      <div class="capability-card">
+        <h3>+ New workspace</h3>
+        <p>Connect a source to start synthesizing.</p>
+      </div>
+    </div>
+
+    <h2 style="font-size:18px;margin:32px 0 12px">Insight feed</h2>
+    <div class="answer-card show" style="display:block">
+      <div class="feed-item">
+        <span class="feed-time">2m ago</span> — New connection found between <strong>Pricing Strategy v3</strong> and <strong>Competitor Deep-Dive</strong>.
+      </div>
+      <div class="feed-item">
+        <span class="feed-time">1h ago</span> — Conflict flagged in <strong>Q1 Forecast</strong> vs. April board update.
+      </div>
+      <div class="feed-item">
+        <span class="feed-time">Yesterday</span> — 3 new documents synced from Slack.
+      </div>
+    </div>
+  </main>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span><span class="footer-brand">Vanad</span> · Lagos, Nigeria</span>
+      <span>© 2026 Vanad. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
